@@ -1,3 +1,1 @@
-![logo](http://dreal.github.io/images/dReal-logo.svg)
-
-dReal is an SMT solver for first-order logic formulas over real numbers. It can handle formulas with a wide range of nonlinear real functions in the framework of delta-complete decision procedures.
+<a href="url"><img src="http://dreal.github.io/images/dReal-logo.svg" align="left" height="48" width="48" ></a> dReal is an SMT solver for first-order logic formulas over real numbers. It can handle formulas with a wide range of nonlinear real functions in the framework of delta-complete decision procedures.
