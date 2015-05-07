@@ -1,7 +1,7 @@
-Theory
-
 Usage
 
 API
 
 Code
+
+Theory
